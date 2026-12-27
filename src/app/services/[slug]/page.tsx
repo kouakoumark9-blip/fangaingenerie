@@ -37,9 +37,9 @@ export default async function ServicePage({ params }: Props) {
   return (
     <PageShell>
       <section className="relative isolate flex min-h-[16rem] items-end overflow-hidden bg-ink text-white on-dark sm:min-h-[22rem]">
-        <Image src={service.image} alt={service.imageAlt} fill priority sizes="100vw" className="-z-20 object-cover object-[50%_30%]" />
+        <Image src={service.image} alt={service.imageAlt} fill priority sizes="100vw" className="anim-photo -z-20 object-cover object-[50%_30%]" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 to-black/25" aria-hidden="true" />
-        <div className="mx-auto w-full max-w-6xl px-4 pb-8">
+        <div className="anim-texte mx-auto w-full max-w-6xl px-4 pb-8">
           <nav aria-label="Fil d’Ariane" className="text-sm">
             <Link prefetch={false} href="/" className="underline-offset-4 hover:underline">Accueil</Link>
             <span aria-hidden="true" className="mx-2">/</span>

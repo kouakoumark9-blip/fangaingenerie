@@ -21,7 +21,7 @@ export function About({ teaser = false }: { teaser?: boolean }) {
             <MoreLink href="/qui-sommes-nous/">En savoir plus sur FANGA</MoreLink>
           )}
         </div>
-        <div className="relative order-first -mx-4 aspect-[3/2] sm:mx-0 sm:w-full lg:order-none">
+        <div className="relative order-first -mx-4 aspect-[3/2] overflow-hidden sm:mx-0 sm:w-full lg:order-none">
           <Image
             src="/images/technicien-reseau.webp"
             alt="Technicien fixant un commutateur dans une baie réseau"

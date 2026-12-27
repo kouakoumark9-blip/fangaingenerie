@@ -84,7 +84,7 @@ export default function AboutPage() {
               </li>
             </ul>
           </div>
-          <div className="relative min-h-72">
+          <div className="relative min-h-72 overflow-hidden">
             <Image src="/services/conseil-audit.webp" alt="Équipe en réunion de travail autour d’une table" fill loading="lazy" sizes="(min-width: 1024px) 560px, 100vw" className="object-cover" />
           </div>
         </div>

@@ -88,7 +88,7 @@ export function Header() {
       </div>
 
       {open && (
-        <div id="menu-mobile" ref={panelRef} className="fixed inset-x-0 top-20 bottom-0 overflow-y-auto bg-white px-4 pb-8 pt-4 sm:top-24 lg:hidden">
+        <div id="menu-mobile" ref={panelRef} className="anim-menu fixed inset-x-0 top-20 bottom-0 overflow-y-auto bg-white px-4 pb-8 pt-4 sm:top-24 lg:hidden">
           <nav aria-label="Menu mobile">
             <ul className="divide-y divide-slate-200">
               {navLinks.map((link) => (

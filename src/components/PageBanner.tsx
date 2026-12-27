@@ -4,7 +4,7 @@ import Link from "next/link";
 export function PageBanner({ title, intro }: { title: string; intro?: string }) {
   return (
     <section className="on-dark bg-navy text-white">
-      <div className="mx-auto max-w-6xl px-4 py-8 sm:py-14">
+      <div className="anim-texte mx-auto max-w-6xl px-4 py-8 sm:py-14">
         <nav aria-label="Fil d’Ariane" className="text-sm text-blue-100">
           <Link prefetch={false} href="/" className="underline-offset-4 hover:underline">
             Accueil

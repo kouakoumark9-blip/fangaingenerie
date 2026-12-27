@@ -54,3 +54,35 @@ h1, h2, h3, h4 {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ───────── Mouvement : court et discret ─────────
+   Voir aussi components/Motion.tsx (apparition au défilement). */
+@media (prefers-reduced-motion: no-preference) {
+  a, button {
+    transition: color 0.2s, background-color 0.2s, border-color 0.2s, scale 0.15s;
+  }
+  a[class*="bg-"]:active, button:active {
+    scale: 0.97;
+  }
+  .anim-photo {
+    animation: photo 6s cubic-bezier(0.2, 0.6, 0.2, 1);
+  }
+  .anim-texte > * {
+    animation: montee 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+  }
+  .anim-texte > :nth-child(2) { animation-delay: 0.12s; }
+  .anim-texte > :nth-child(3) { animation-delay: 0.24s; }
+  .anim-menu {
+    animation: menu 0.25s ease-out;
+  }
+  .group img, .lucide-chevron-right {
+    transition: scale 0.5s ease-out, translate 0.2s ease-out;
+  }
+  @media (hover: hover) {
+    .group:hover img { scale: 1.05; }
+    a:hover > .lucide-chevron-right { translate: 5px 0; }
+  }
+}
+@keyframes photo { from { scale: 1.08; } }
+@keyframes montee { from { opacity: 0; translate: 0 24px; } }
+@keyframes menu { from { opacity: 0; translate: 0 -12px; } }

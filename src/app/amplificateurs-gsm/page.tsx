@@ -16,9 +16,9 @@ export default function GsmPage() {
   return (
     <PageShell>
       <section className="on-dark relative isolate flex min-h-[16rem] items-end overflow-hidden bg-ink text-white sm:min-h-[22rem]">
-        <Image src="/images/antennes-relais.webp" alt="Antennes-relais de téléphonie mobile" fill priority sizes="100vw" className="-z-20 object-cover" />
+        <Image src="/images/antennes-relais.webp" alt="Antennes-relais de téléphonie mobile" fill priority sizes="100vw" className="anim-photo -z-20 object-cover" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 to-black/25" aria-hidden="true" />
-        <div className="mx-auto w-full max-w-6xl px-4 pb-8">
+        <div className="anim-texte mx-auto w-full max-w-6xl px-4 pb-8">
           <nav aria-label="Fil d’Ariane" className="text-sm">
             <Link prefetch={false} href="/" className="underline-offset-4 hover:underline">Accueil</Link>
             <span aria-hidden="true" className="mx-2">/</span>

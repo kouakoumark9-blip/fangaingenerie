@@ -8,7 +8,7 @@ export function Gsm() {
   return (
     <section className="border-t border-slate-200 bg-white pb-12 sm:py-20">
       <div className="mx-auto grid max-w-6xl items-center gap-8 px-4 lg:gap-10 lg:grid-cols-2 lg:gap-16">
-        <div className="relative -mx-4 aspect-[3/2] sm:mx-0 sm:w-full">
+        <div className="relative -mx-4 aspect-[3/2] overflow-hidden sm:mx-0 sm:w-full">
           <Image
             src="/images/appel-bureau.webp"
             alt="Femme au téléphone à son bureau"

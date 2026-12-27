@@ -2,6 +2,7 @@ import { Header } from "./Header";
 import { Footer } from "./Footer";
 import { WhatsAppButton } from "./WhatsAppButton";
 import { JsonLd } from "./JsonLd";
+import { Motion } from "./Motion";
 
 /** Gabarit commun des pages : en-tête, contenu, pied de page, bouton WhatsApp. */
 export function PageShell({ children, jsonLd = false }: { children: React.ReactNode; jsonLd?: boolean }) {
@@ -17,6 +18,7 @@ export function PageShell({ children, jsonLd = false }: { children: React.ReactN
       <main id="contenu">{children}</main>
       <Footer />
       <WhatsAppButton />
+      <Motion />
       {jsonLd && <JsonLd />}
     </>
   );

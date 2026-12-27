@@ -20,11 +20,11 @@ export function Hero() {
           fill
           priority
           sizes="100vw"
-          className="-z-20 object-cover object-[30%_30%]"
+          className="anim-photo -z-20 object-cover object-[30%_30%]"
         />
         {/* Dégradé sombre en bas : lisibilité du titre */}
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/55 to-transparent to-75%" aria-hidden="true" />
-        <div className="mx-auto w-full max-w-6xl px-4 pb-8 sm:pb-16 sm:text-right">
+        <div className="anim-texte mx-auto w-full max-w-6xl px-4 pb-8 sm:pb-16 sm:text-right">
           <h1 className="max-w-3xl sm:ml-auto text-[1.7rem] font-bold leading-tight sm:text-5xl">
             Ingénierie et infrastructures techniques à Abidjan
           </h1>
