@@ -49,7 +49,7 @@ export function Footer() {
               {company.email}
             </a>
           </p>
-          <p className="flex gap-3 text-neutral-300">
+          <p className="flex gap-3 text-blue-100">
             <MapPin className="mt-0.5 size-4 shrink-0 text-accent lg:hidden xl:block" aria-hidden="true" />
             <span>
               {company.address.street}, <span className="whitespace-nowrap">{company.address.locality}</span>
@@ -59,7 +59,7 @@ export function Footer() {
       </div>
 
       <div className="border-t border-white/15">
-        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-5 text-sm text-neutral-300 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-5 text-sm text-blue-100 sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 {company.name} — Tous droits réservés.</p>
           <ul className="flex flex-wrap gap-x-5 gap-y-1">
             <li>

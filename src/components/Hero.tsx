@@ -32,7 +32,7 @@ export function Hero() {
             Réseaux, télécoms, sécurité électronique, énergie et domotique : étude, installation et maintenance.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3 sm:justify-end">
-            <Link prefetch={false} href="/contact/" className="bg-accent px-5 py-3 font-semibold text-ink hover:bg-accent-soft sm:px-6">
+            <Link prefetch={false} href="/contact/" className="bg-brand px-5 py-3 font-semibold hover:bg-brand-dark sm:px-6">
               Demander un devis
             </Link>
             <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" data-track-place="hero" className="hidden bg-whatsapp px-6 py-3 font-semibold hover:bg-whatsapp-dark sm:block">

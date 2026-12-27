@@ -42,7 +42,7 @@ export default function AboutPage() {
       <section className="bg-white py-12 sm:py-20">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 lg:grid-cols-2">
           <div>
-            <h2 className="text-[1.65rem] font-bold leading-tight text-ink sm:text-4xl">Où nous trouver</h2>
+            <h2 className="text-[1.65rem] font-bold leading-tight text-sky sm:text-4xl">Où nous trouver</h2>
             <p className="mt-3 text-slate-600">
               Nos bureaux sont à Cocody Angré. Nous intervenons à {company.serviceArea.replace("et environs", "et dans les environs")}.
             </p>

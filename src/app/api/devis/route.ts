@@ -71,17 +71,17 @@ export async function POST(request: Request) {
   ];
 
   const html = `
-    <div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;color:#171717">
-      <h2 style="background:#17181A;color:#fff;padding:16px;margin:0">Nouvelle demande de devis</h2>
+    <div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;color:#0f172a">
+      <h2 style="background:#3363AD;color:#fff;padding:16px;margin:0">Nouvelle demande de devis</h2>
       <table style="width:100%;border-collapse:collapse">
         ${rows
           .map(
             ([k, v]) =>
-              `<tr><td style="padding:10px;border-bottom:1px solid #e4e4e4;font-weight:bold;vertical-align:top;width:35%">${esc(k)}</td><td style="padding:10px;border-bottom:1px solid #e4e4e4;white-space:pre-wrap">${esc(v)}</td></tr>`,
+              `<tr><td style="padding:10px;border-bottom:1px solid #e2e8f0;font-weight:bold;vertical-align:top;width:35%">${esc(k)}</td><td style="padding:10px;border-bottom:1px solid #e2e8f0;white-space:pre-wrap">${esc(v)}</td></tr>`,
           )
           .join("")}
       </table>
-      <p style="color:#6b6b6b;font-size:12px">Demande envoyée depuis le site ${esc(company.name)}.</p>
+      <p style="color:#64748b;font-size:12px">Demande envoyée depuis le site ${esc(company.name)}.</p>
     </div>`;
   const text = rows.map(([k, v]) => `${k} : ${v}`).join("\n");
 

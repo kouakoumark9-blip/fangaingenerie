@@ -89,7 +89,7 @@ export default async function ServicePage({ params }: Props) {
             <Link
               href={`/contact/?projet=${encodeURIComponent(service.title)}`}
               prefetch={false}
-              className="mt-5 block bg-accent px-5 py-3 text-center font-semibold text-ink hover:bg-accent-soft"
+              className="mt-5 block bg-brand px-5 py-3 text-center font-semibold text-white hover:bg-brand-dark"
             >
               Remplir le formulaire
             </Link>

@@ -70,7 +70,7 @@ export function Header() {
             ))}
           </ul>
         </nav>
-        <Link prefetch={false} href="/contact/" className="hidden shrink-0 whitespace-nowrap bg-accent px-4 py-3 text-[15px] font-semibold text-ink hover:bg-accent-soft xl:block">
+        <Link prefetch={false} href="/contact/" className="hidden shrink-0 whitespace-nowrap bg-brand px-4 py-3 text-[15px] font-semibold text-white hover:bg-brand-dark xl:block">
           Demander un devis
         </Link>
 
@@ -98,7 +98,7 @@ export function Header() {
                     href={link.href}
                     onClick={close}
                     aria-current={isActive(link.href) ? "page" : undefined}
-                    className={`block px-2 py-4 text-base font-bold hover:text-brand ${isActive(link.href) ? "border-l-4 border-accent pl-3 text-ink" : "text-ink"}`}
+                    className={`block px-2 py-4 text-base font-bold hover:text-brand ${isActive(link.href) ? "text-brand" : "text-ink"}`}
                   >
                     {link.label}
                   </Link>
@@ -106,7 +106,7 @@ export function Header() {
               ))}
             </ul>
           </nav>
-          <Link prefetch={false} href="/contact/" onClick={close} className="mt-6 block bg-accent px-4 py-3.5 text-center font-bold text-ink">
+          <Link prefetch={false} href="/contact/" onClick={close} className="mt-6 block bg-brand px-4 py-3.5 text-center font-bold text-white">
             Demander un devis
           </Link>
           <a href={`tel:${company.phones[0].tel}`} data-track-place="menu-mobile" className="mt-3 flex items-center justify-center gap-2 border border-slate-400 px-4 py-3.5 font-semibold text-ink">

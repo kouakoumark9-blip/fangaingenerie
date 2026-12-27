@@ -1,27 +1,17 @@
 @import "tailwindcss";
 
-/* ───────── Charte FANGA : anthracite, jaune du casque, blanc ─────────
-   Pas de bleu sur le site (seul le logo garde ses couleurs d'origine).
-   Contrastes WCAG AA : blanc sur anthracite 16:1 · noir sur jaune 12:1
+/* ───────── Charte FANGA : bleu et jaune du logo ─────────
+   Contrastes WCAG AA : blanc sur bleu 5,9:1 · noir sur jaune 12:1
    Le jaune ne s'utilise jamais en texte sur fond clair. */
 @theme inline {
   --color-ink: #101114;
-  --color-brand: #1f2023; /* blocs sombres, liens, icônes */
-  --color-brand-dark: #3d3e42; /* survol des blocs sombres */
-  --color-navy: #17181a; /* bandeaux et pied de page */
+  --color-brand: #3363ad; /* blocs, boutons, liens */
+  --color-brand-dark: #264b87; /* survol */
+  --color-navy: #264b87; /* bandeaux et pied de page */
   --color-accent: #fec841; /* jaune du casque : texte noir dessus */
   --color-accent-soft: #ffd873;
-  /* Gris neutres : ceux de Tailwind « slate » tirent vers le bleu */
-  --color-slate-50: #fafafa;
-  --color-slate-100: #f4f4f4;
-  --color-slate-200: #e4e4e4;
-  --color-slate-400: #9b9b9b;
-  --color-slate-500: #6b6b6b;
-  --color-slate-600: #525252;
-  --color-slate-700: #404040;
-  --color-slate-800: #262626;
-  --color-slate-900: #171717;
-  --color-surface: #f7f7f6;
+  --color-sky: #3e8fce; /* bleu clair du logo : grands titres seulement (3,5:1) */
+  --color-surface: #f8fafc;
   --color-whatsapp: #0f7a41;
   --color-whatsapp-dark: #0b5f32;
   --font-sans: var(--font-montserrat), system-ui, sans-serif;
@@ -39,7 +29,7 @@ html {
 
 body {
   background: #fff;
-  color: #171717;
+  color: #0f172a;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
 }
@@ -55,7 +45,7 @@ h1, h2, h3, h4 {
   border-radius: 4px;
 }
 .on-dark :focus-visible {
-  outline-color: var(--color-accent);
+  outline-color: #fff;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { services } from "@/data/services";
 import { SectionHeading } from "./Section";
 
-/** Cartes photo avec bandeau anthracite. Un clic ouvre la page du domaine. */
+/** Cartes photo avec bandeau bleu. Un clic ouvre la page du domaine. */
 export function Services({ heading = true }: { heading?: boolean }) {
   return (
     <section id="services" className={heading ? "bg-surface py-12 sm:py-20" : "bg-white py-10 sm:py-16"}>
@@ -23,7 +23,7 @@ export function Services({ heading = true }: { heading?: boolean }) {
                     className="object-cover"
                   />
                 </span>
-                <span className="flex min-h-[4.75rem] items-center border-t-4 border-accent bg-brand px-2.5 py-2.5 text-[0.8rem] font-semibold max-[350px]:px-2 max-[350px]:text-[0.68rem] leading-snug sm:px-4 sm:py-3 sm:text-base text-white group-hover:bg-brand-dark">
+                <span className="flex min-h-[4.75rem] items-center bg-brand px-2.5 py-2.5 text-[0.8rem] font-semibold max-[350px]:px-2 max-[350px]:text-[0.68rem] leading-snug sm:px-4 sm:py-3 sm:text-base text-white group-hover:bg-brand-dark">
                   {service.title}
                 </span>
                 <span className="hidden p-4 text-sm text-slate-600 sm:block">{service.pitch}</span>

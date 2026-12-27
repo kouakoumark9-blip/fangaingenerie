@@ -92,7 +92,7 @@ export default function GsmPage() {
             <Link
               prefetch={false}
               href={`/contact/?projet=${encodeURIComponent(gsm.projectType)}`}
-              className="mt-2 block bg-accent px-5 py-3 text-center font-semibold text-ink hover:bg-accent-soft"
+              className="mt-2 block bg-brand px-5 py-3 text-center font-semibold text-white hover:bg-brand-dark"
             >
               Remplir le formulaire
             </Link>
